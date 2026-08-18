@@ -1,0 +1,16 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ["Sora", "sans-serif"],
+        serif: ["Fraunces", "serif"],
+      },
+      colors: {
+        base: "#0a0518",
+      },
+    },
+  },
+  plugins: [],
+};
